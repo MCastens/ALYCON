@@ -2,21 +2,47 @@
 
 Independent research in mechanistic interpretability, causal computation, and information dynamics.
 
-## Current research
+## Research mission
 
-ALYCON is an ongoing research program developing mathematical and computational methods to investigate how learned neural network computations produce model behavior.
+ALYCON investigates how trained neural networks construct, exchange, select, and transform information to produce behavior. The long-term objective is to recover inspectable computational explanations that predict the consequences of interventions and generalize across model architectures and learned capabilities.
 
-Current research areas include:
+The program is experimental research, not a released interpretability product.
 
-- Mechanistic interpretability of transformer models.
-- Predictive evaluation of causal interventions.
-- Information formation, transport, retrieval, and nonlinear transformation.
-- Recovery of learned computations and cross-architecture generalization.
-- Controlled evaluation of dense and mixture-of-experts neural networks.
+## Research update — December 9, 2026
 
-The research program uses pretrained and custom-trained models. Its evaluation approach emphasizes prospective prediction, controlled experiments, held-out testing, numerical verification, and preservation of negative results.
+The current program spans controlled custom-trained networks, pretrained dense transformers, and exploratory mixture-of-experts investigations. Model families studied include SmolLM2, GPT-2, Pythia, and Qwen, at different experimental stages.
 
-This repository is the public-facing research record, not a distribution of the ALYCON framework. Current neural network research is ongoing; detailed results and evaluation artifacts are not yet included in this repository. No claim of complete model interpretability, universal generalization, or independently established methodological novelty is made.
+Research has progressed from isolated intervention prediction toward connected reconstruction of learned computations and the study of multi-token behavior.
+
+### Selected internal experimental results
+
+The following aggregate results summarize two distinct held-out evaluation panels on SmolLM2-135M-Instruct. The original model weights were not updated. Forecasts were recorded before their corresponding native reference interventions were evaluated.
+
+| Evaluation | Scope | Selected result |
+| --- | --- | --- |
+| Internal causal-response prediction | 24 constructed contexts; 48 lexical interventions | 99.47% reduction in pooled squared prediction error relative to a no-change baseline |
+| Connected isolated output-effect prediction | 24 additional constructed contexts; 56 lexical interventions | 99.81% reduction in pooled squared prediction error relative to a no-change baseline |
+| Dominant-source identification | Second evaluation; 24 contexts | Agreement with the model's strongest tested source in 24/24 contexts |
+
+For the second evaluation, a stronger comparison method achieved 94.66% error reduction against the same no-change baseline. The connected candidate reduced that comparator's remaining pooled squared error by 96.48%, with improvement across all eight evaluated lexical families.
+
+These are **conditional internal research results**, not general model accuracy or a percentage of an entire network that has been explained. The source-identification metric predicts the model's behavior, including errors; the model's base grammatical competence on the second panel was 18/24. The evaluated implementations retain substantial use of the original model's learned weights and computations. They do not establish a computational speed advantage.
+
+Additional investigations cover larger pretrained models, nonlinear interactions, multi-token generation, and expert routing. Those results remain under technical and disclosure review.
+
+## Scientific standards
+
+ALYCON's evaluation approach emphasizes:
+
+- Prospective forecasts, with recorded prediction and reference stages.
+- Held-out evaluation panels, causal interventions, matched controls, and stronger comparators where appropriate.
+- Explicit distinctions between numerical reconstruction, causal evidence, behavioral prediction, and learned-algorithm recovery.
+- Preservation of failed hypotheses, negative results, and model-specific limitations.
+- Versioned research artifacts and numerical verification.
+
+Current results are internally evaluated and have not undergone independent external replication or peer review. Comprehensive comparisons against leading published methods and a formal novelty assessment remain outstanding. Internal prediction seals are not equivalent to independent preregistration.
+
+The research recognizes substantial overlap with established work in mechanistic interpretability and mathematical analysis of neural networks. No claim of complete model interpretability, universal generalization, or independently established methodological novelty is made.
 
 ## Earlier research: information dynamics
 
@@ -31,14 +57,16 @@ These earlier studies are distinct from the current mechanistic interpretability
 
 ## Publication and access
 
-Selected research documentation and evaluation artifacts may be released following technical and disclosure review. The core implementation, unpublished methods, internal experiments, and development materials are not distributed here.
+This repository is the public-facing research record. New documentation is released selectively after technical and disclosure review. The current research engine, unpublished computational methods, detailed protocols, raw evaluation artifacts, and development materials are not distributed as part of this research update.
 
-The existing [license](LICENSE) applies to the materials within its stated scope; this repository does not grant access or rights to the private framework.
+The existing [license](LICENSE) applies to materials within its stated scope. No additional license to the private framework is granted by this overview.
+
+Research collaboration and independent evaluation inquiries are welcome. Any confidential technical evaluation would be subject to separately agreed access and confidentiality arrangements. This overview does not establish patent status or legal protection for any particular technique.
 
 ## Contact
 
-For research discussion, collaboration, or evaluation inquiries, open an issue in this repository.
-
 Maintained by Michael Castens.
 
-*Research overview updated December 2026.*
+For non-confidential research discussion, collaboration, or evaluation inquiries, open an issue in this repository. Please do not post confidential technical material or private information in public issues.
+
+*Research overview updated December 9, 2026.*

@@ -6,7 +6,7 @@ authors:
   - family-names: Castens
     given-names: Michael
 date-released: 2026-12-10
-version: "2026-12-10"
+version: "2026-12-10.1"
 repository-code: "https://github.com/MCastens/ALYCON"
 abstract: "Public documentation of an independent research program. This record does not distribute the private research software."
 preferred-citation:
@@ -17,4 +17,4 @@ preferred-citation:
       given-names: Michael
   year: 2026
   month: 12
-  url: "https://github.com/MCastens/ALYCON/blob/146e1c6efb7db73ea2c134b8478f0d930d6abc62/research/2026-12-10-cross-model-evidence.md"
+  url: "https://github.com/MCastens/ALYCON/blob/0fed8c0616ffd0bbba89e12ed3f2341bff9dd400/research/2026-12-10-cross-model-evidence.md"

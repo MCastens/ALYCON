@@ -17,6 +17,11 @@ The program studies controlled custom-trained networks, pretrained dense transfo
 
 ## Research
 
+**[What transferred to GPT-2 Large and Pythia-1B](research/2026-12-10-cross-model-evidence.md)**  
+December 10, 2026 (UTC) · Internal research update
+
+A held-out comparison on two pretrained architectures, with matched controls, a failed gate, and a separately scoped exploratory Ergo result.
+
 **[Predictive causal reconstruction in pretrained transformers](research/2026-12-09-causal-reconstruction.md)**  
 December 9, 2026 · Internal research update
 
@@ -28,7 +33,7 @@ Our evaluation approach emphasizes prospective predictions, held-out tests, caus
 
 ## Publication record
 
-- [Machine-readable selected results](research/2026-12-09-results.json)
+- Machine-readable selected results: [SmolLM2](research/2026-12-09-results.json) and [cross-model evaluation](research/2026-12-10-cross-model-results.json)
 - [Public release provenance and verification](PROVENANCE.md)
 - [SHA-256 checksums](SHA256SUMS)
 - [Citation metadata](CITATION.cff)
@@ -39,4 +44,4 @@ ALYCON is an independent research program, not a released software product. This
 
 Maintained by Michael Castens. For non-confidential collaboration or independent evaluation inquiries, open a GitHub issue. Please do not post confidential material in public issues.
 
-*Last updated December 9, 2026.*
+*Last updated December 10, 2026 (UTC).*

@@ -1,0 +1,60 @@
+{
+  "release_date_utc": "2026-12-10",
+  "status": "internal results; independent replication pending",
+  "dense_evaluation": {
+    "shared_held_out_passages": 16,
+    "edits_per_passage": 2,
+    "fixed_continuation_positions": 2,
+    "comparison": "prior ALYCON method with the same downstream reader",
+    "metric": "pooled squared prediction error reduction over centered output scores",
+    "models": [
+      {
+        "model": "GPT-2 Large",
+        "combined_effect_error_reduction_percent": [
+          44.94,
+          58.34
+        ],
+        "interaction_error_reduction_percent": [
+          28.8,
+          46.82
+        ],
+        "native_next_token_switches": {
+          "previous": 5,
+          "updated": 6,
+          "observed": 6
+        }
+      },
+      {
+        "model": "Pythia-1B",
+        "combined_effect_error_reduction_percent": [
+          43.51,
+          38.05
+        ],
+        "interaction_error_reduction_percent": [
+          27.47,
+          38.63
+        ],
+        "native_next_token_switches": {
+          "previous": 2,
+          "updated": 3,
+          "observed": 3
+        }
+      }
+    ],
+    "failed_comparison": {
+      "model": "Pythia-1B",
+      "variant": "restricted variant",
+      "interaction_error_reduction_percent": 4.34,
+      "prespecified_minimum_percent": 10,
+      "robust_to_omitting_any_one_passage": false
+    }
+  },
+  "ergo_exploratory": {
+    "contexts": 1,
+    "tokens_in_context": 2,
+    "tested_substitutions": 256,
+    "substitutions_producing_specific_next_router_switch": 75,
+    "full_model_run": false
+  },
+  "limitations": "Fixed continuation positions, small internal evaluations and one exposed Ergo context; not general accuracy, independent replication, standalone algorithm recovery or runtime improvement."
+}

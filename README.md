@@ -20,12 +20,16 @@ The program studies controlled custom-trained networks, pretrained dense transfo
 **[What transferred to GPT-2 Large and Pythia-1B](research/2026-12-10-cross-model-evidence.md)**  
 December 10, 2026 (UTC) · Internal research update
 
-A held-out comparison on two pretrained architectures, with matched controls, a failed gate, and a separately scoped exploratory Ergo result.
+A held-out comparison on two pretrained architectures, with a retrospective baseline comparison, a failed gate, and a separately scoped exploratory Ergo result.
 
 **[Predictive causal reconstruction in pretrained transformers](research/2026-12-09-causal-reconstruction.md)**  
 December 9, 2026 · Internal research update
 
 Two held-out evaluations of SmolLM2-135M-Instruct examine internal causal responses and isolated output effects. The results, comparison baselines and limitations are documented in the research note.
+
+## Historical scope
+
+Earlier repository snapshots report an elliptic-curve classification exercise that recovered the [known association between complex multiplication and the frequency of zero Frobenius traces](https://arxiv.org/abs/math/0409501). Treat that result as a known-answer check, not evidence of a new mathematical result or of general performance on AI systems. The current language-model experiments are a separate body of evidence. Historical wording is preserved in Git history and should not be read as a current claim about patent status.
 
 ## Research standards
 

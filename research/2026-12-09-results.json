@@ -20,7 +20,13 @@
       "stronger_comparator_percent": 94.66,
       "reported_remaining_error_reduction_percent": 96.48,
       "improved_lexical_families": 8,
-      "tested_lexical_families": 8
+      "tested_lexical_families": 8,
+      "stronger_comparator": "Finite perturbation evaluated with the original context held fixed",
+      "direction_matches": {
+        "connected": 54,
+        "comparator": 54,
+        "total": 56
+      }
     },
     {
       "name": "Dominant tested source",

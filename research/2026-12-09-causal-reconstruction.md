@@ -11,10 +11,10 @@ This study investigates whether internal causal responses and isolated output ef
 | Evaluation | Held-out scope | Result |
 | --- | --- | --- |
 | Internal causal response | 24 constructed contexts; 48 lexical interventions | 99.47% reduction in pooled squared prediction error versus a no-change baseline |
-| Connected isolated output effect | 24 additional constructed contexts; 56 lexical interventions | 99.81% reduction in pooled squared prediction error versus a no-change baseline |
+| Connected isolated output effect | 24 additional constructed contexts; 56 lexical interventions | 96.48% reduction in remaining pooled squared prediction error versus the finite perturbation comparator with the original context held fixed |
 | Dominant tested source | Second panel; 24 contexts | Agreement in 24/24 contexts |
 
-On the second panel, a stronger comparator reduced pooled squared error by 94.66% against the same no-change baseline. The connected candidate reduced that comparator's remaining error by 96.48%, improving all eight lexical families.
+On the second panel, the finite perturbation comparator reduced pooled squared error by 94.66% versus predicting no change. The ALYCON candidate reduced it by 99.81% versus no change and improved on the finite comparator in all eight lexical families. Both approaches predicted the direction of the isolated effect on 54 of 56 interventions; the improvement was in predicting its magnitude.
 
 These are distinct measurements, not a pooled measure of model understanding. Forecasts were recorded before the corresponding native reference interventions were evaluated.
 

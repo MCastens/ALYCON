@@ -5,16 +5,16 @@ type: software
 authors:
   - family-names: Castens
     given-names: Michael
-date-released: 2026-12-09
-version: "2026-12-09"
+date-released: 2026-12-10
+version: "2026-12-10"
 repository-code: "https://github.com/MCastens/ALYCON"
 abstract: "Public documentation of an independent research program. This record does not distribute the private research software."
 preferred-citation:
   type: report
-  title: "Predictive causal reconstruction in pretrained transformers"
+  title: "What transferred to GPT-2 Large and Pythia-1B"
   authors:
     - family-names: Castens
       given-names: Michael
   year: 2026
   month: 12
-  url: "https://github.com/MCastens/ALYCON/blob/ec8eaf80595c23a3bfd1dbc3e074b43e4af47977/research/2026-12-09-causal-reconstruction.md"
+  url: "https://github.com/MCastens/ALYCON/blob/146e1c6efb7db73ea2c134b8478f0d930d6abc62/research/2026-12-10-cross-model-evidence.md"

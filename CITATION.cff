@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you refer to this research record, please cite the dated update and its exact Git commit."
+title: "ALYCON: Research in Mechanistic Interpretability and Causal Computation"
+type: software
+authors:
+  - family-names: Castens
+    given-names: Michael
+date-released: 2026-12-09
+version: "2026-12-09"
+repository-code: "https://github.com/MCastens/ALYCON"
+abstract: "Public documentation of an independent research program. This record does not distribute the private research software."
+preferred-citation:
+  type: report
+  title: "Predictive causal reconstruction in pretrained transformers"
+  authors:
+    - family-names: Castens
+      given-names: Michael
+  year: 2026
+  month: 12
+  url: "https://github.com/MCastens/ALYCON/blob/ec8eaf80595c23a3bfd1dbc3e074b43e4af47977/research/2026-12-09-causal-reconstruction.md"

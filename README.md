@@ -26,6 +26,13 @@ Two held-out evaluations of SmolLM2-135M-Instruct examine internal causal respon
 
 Our evaluation approach emphasizes prospective predictions, held-out tests, causal controls, numerical verification, and preservation of negative results. See [Research and evaluation standards](RESEARCH_STANDARDS.md).
 
+## Publication record
+
+- [Machine-readable selected results](research/2026-12-09-results.json)
+- [Public release provenance and verification](PROVENANCE.md)
+- [SHA-256 checksums](SHA256SUMS)
+- [Citation metadata](CITATION.cff)
+
 ## Access and collaboration
 
 ALYCON is an independent research program, not a released software product. This repository contains selected public research documentation. The private implementation, unpublished methods and underlying evaluation artifacts are not distributed.

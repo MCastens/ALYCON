@@ -1,0 +1,33 @@
+{
+  "release_date": "2026-12-09",
+  "model": "SmolLM2-135M-Instruct",
+  "status": "internal research; not independently replicated",
+  "source": "research/2026-12-09-causal-reconstruction.md",
+  "evaluations": [
+    {
+      "name": "Internal causal response",
+      "contexts": 24,
+      "lexical_interventions": 48,
+      "metric": "pooled squared prediction error reduction relative to no change",
+      "value_percent": 99.47
+    },
+    {
+      "name": "Connected isolated output effect",
+      "contexts": 24,
+      "lexical_interventions": 56,
+      "metric": "pooled squared prediction error reduction relative to no change",
+      "value_percent": 99.81,
+      "stronger_comparator_percent": 94.66,
+      "reported_remaining_error_reduction_percent": 96.48,
+      "improved_lexical_families": 8,
+      "tested_lexical_families": 8
+    },
+    {
+      "name": "Dominant tested source",
+      "agreement": 24,
+      "contexts": 24,
+      "base_grammatical_competence": 18
+    }
+  ],
+  "limitations": "Distinct evaluations; not general model accuracy, runtime improvement, or fraction of model explained. Values are previously reported and rounded; remaining-error reduction is reported from unrounded values, not recalculated from displayed percentages."
+}
